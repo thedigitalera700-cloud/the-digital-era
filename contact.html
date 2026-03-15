@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Digital Era</title>
+    <link rel="stylesheet" href="style.css?v=2.0">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container nav-container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i data-lucide="zap"></i> DIGITAL <span>ERA</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="https://wa.me/918276091033" target="_blank" style="color:#25d366;"><i data-lucide="message-circle" style="width:20px; vertical-align:middle;"></i> WhatsApp</a></li>
+                    <li><a href="https://youtube.com/@rawsidetraders?si=1--viu9Lg8ERiPF3" target="_blank" style="color:#ff0000; margin-left: 0.5rem;"><i data-lucide="youtube" style="width:20px; vertical-align:middle;"></i> YouTube</a></li>
+                    <li><a href="register.html" class="btn btn-primary">Join Now</a></li>
+                </ul>
+                <button class="mobile-menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap"></i> DIGITAL <span>ERA</span>
+            </a>
+            <button onclick="closeMobileNav()" style="background:none; border:none; color:white; cursor:pointer;">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html" onclick="closeMobileNav()">Home</a></li>
+            <li><a href="about.html" onclick="closeMobileNav()">About Us</a></li>
+            <li><a href="opportunities.html" onclick="closeMobileNav()">Opportunities</a></li>
+            <li><a href="how-it-works.html" onclick="closeMobileNav()">How It Works</a></li>
+            <li><a href="contact.html" onclick="closeMobileNav()">Contact</a></li>
+            <li><a href="https://wa.me/918276091033" target="_blank" onclick="closeMobileNav()" style="color:#25d366;"><i data-lucide="message-circle" style="width:18px; vertical-align:middle;"></i> WhatsApp Chat</a></li>
+            <li><a href="https://youtube.com/@rawsidetraders?si=1--viu9Lg8ERiPF3" target="_blank" onclick="closeMobileNav()" style="color:#ff0000;"><i data-lucide="youtube" style="width:18px; vertical-align:middle;"></i> YouTube Channel</a></li>
+            <li><a href="register.html" class="btn btn-primary" onclick="closeMobileNav()" style="text-align:center;">Join Now</a></li>
+        </ul>
+    </div>
+
+    <section class="section-padding" style="margin-top: 5rem;">
+        <div class="container">
+            <div class="section-title text-center" data-reveal>
+                <h2>Get in <span>Touch</span></h2>
+                <p>Have questions? We're here to help you start your digital journey.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div style="display: flex; flex-direction: column; gap: 2rem;" data-reveal>
+                    <div class="glass-card">
+                        <h4 style="margin-bottom: 1rem;"><i data-lucide="mail" style="color: var(--primary); vertical-align: middle; margin-right: 0.5rem;"></i> Email Support</h4>
+                        <p style="color: var(--text-muted);">thedigitalera700@gmail.com</p>
+                    </div>
+                    <div class="glass-card">
+                        <h4 style="margin-bottom: 1rem;"><i data-lucide="message-circle" style="color: #25d366; vertical-align: middle; margin-right: 0.5rem;"></i> WhatsApp</h4>
+                        <p style="color: var(--text-muted);">+91 8276091033</p>
+                        <a href="https://wa.me/918276091033" target="_blank" style="display: inline-block; margin-top: 1rem; color: #25d366; font-weight: 600;">Chat Now <i data-lucide="external-link" style="width: 14px;"></i></a>
+                    </div>
+                    <div class="glass-card">
+                        <h4 style="margin-bottom: 1rem;"><i data-lucide="clock" style="color: var(--secondary); vertical-align: middle; margin-right: 0.5rem;"></i> Support Hours</h4>
+                        <p style="color: var(--text-muted);">24/7 Priority Support for Members</p>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="margin-bottom: 2rem;">Send us a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <input type="text" placeholder="How can we help?">
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="5" placeholder="Your Message..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-padding" style="background: var(--dark-lighter);">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about starting with Digital Era.</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">1. What kind of work will I be doing? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>You will be working on digital skills, including website design, graphics, content creation, monetization, and other simple tasks. The program is 100% legitimate.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">2. Is this program legitimate and safe? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide genuine training. Over 2000+ people are earning consistently with us. You can verify our credentials upon joining.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">3. How much time do I need daily? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Just 1-2 hours daily. It is flexible and designed to fit into everyone's busy schedule.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">4. When will I start earning? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Most of our members start earning within 1 month. We help you build a sustainable income in 2 months.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">5. Any prior experience needed? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>No prior experience is needed. We provide all the necessary training and mentorship from scratch.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">6. What support do I get after joining? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>After joining, you get daily mentorship, 24/7 WhatsApp support, and access to weekly community calls.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">7. Is any investment required? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Only a nominal fee covers everything—training, tools, and lifetime support. There are no hidden costs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">8. Can I do this alongside my main job? <i data-lucide="chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes! Digital Era is specifically designed for busy people. You can earn in your free time without affecting your main job or studies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/918276091033" class="whatsapp-float" target="_blank">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <!-- Footer same as index -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="index.html" class="logo footer-logo">
+                        <i data-lucide="zap"></i> DIGITAL <span>ERA</span>
+                    </a>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">Digital Era is a leading digital opportunity platform dedicated to helping individuals achieve financial independence.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 1.5rem;">
+                        <a href="https://youtube.com/@rawsidetraders?si=1--viu9Lg8ERiPF3" target="_blank" style="color: #ff0000;"><i data-lucide="youtube"></i></a>
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul style="color: var(--text-muted);">
+                        <li><i data-lucide="mail"></i> thedigitalera700@gmail.com</li>
+                        <li><a href="https://wa.me/918276091033" target="_blank" style="color: inherit;"><i data-lucide="phone"></i> +91 8276091033 (Chat Now)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Digital Era. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Now | Digital Era</title>
+    <link rel="stylesheet" href="style.css?v=2.0">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container nav-container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i data-lucide="zap"></i> DIGITAL <span>ERA</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="https://wa.me/918276091033" target="_blank" style="color:#25d366;"><i data-lucide="message-circle" style="width:20px; vertical-align:middle;"></i> WhatsApp</a></li>
+                    <li><a href="https://youtube.com/@rawsidetraders?si=1--viu9Lg8ERiPF3" target="_blank" style="color:#ff0000; margin-left: 0.5rem;"><i data-lucide="youtube" style="width:20px; vertical-align:middle;"></i> YouTube</a></li>
+                    <li><a href="register.html" class="btn btn-primary">Join Now</a></li>
+                </ul>
+                <button class="mobile-menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap"></i> DIGITAL <span>ERA</span>
+            </a>
+            <button onclick="closeMobileNav()" style="background:none; border:none; color:white; cursor:pointer;">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html" onclick="closeMobileNav()">Home</a></li>
+            <li><a href="about.html" onclick="closeMobileNav()">About Us</a></li>
+            <li><a href="opportunities.html" onclick="closeMobileNav()">Opportunities</a></li>
+            <li><a href="how-it-works.html" onclick="closeMobileNav()">How It Works</a></li>
+            <li><a href="contact.html" onclick="closeMobileNav()">Contact</a></li>
+            <li><a href="https://wa.me/918276091033" target="_blank" onclick="closeMobileNav()" style="color:#25d366;"><i data-lucide="message-circle" style="width:18px; vertical-align:middle;"></i> WhatsApp Chat</a></li>
+            <li><a href="https://youtube.com/@rawsidetraders?si=1--viu9Lg8ERiPF3" target="_blank" onclick="closeMobileNav()" style="color:#ff0000;"><i data-lucide="youtube" style="width:18px; vertical-align:middle;"></i> YouTube Channel</a></li>
+            <li><a href="register.html" class="btn btn-primary" onclick="closeMobileNav()" style="text-align:center;">Join Now</a></li>
+        </ul>
+    </div>
+
+    <section class="section-padding" style="margin-top: 5rem; min-height: 90vh; display: flex; align-items: center;">
+        <div class="container">
+            <div class="register-grid">
+                <div class="register-info" data-reveal>
+                    <h2 class="register-title">Start Your <span class="gradient-text">Future</span> Today</h2>
+                    <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2rem;">By joining Digital Era, you gain access to a platform that has helped 10,000+ people find financial stability through simple digital work.</p>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div style="background: var(--glass); padding: 0.5rem; border-radius: 10px; color: var(--primary);"><i data-lucide="shield-check"></i></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.2rem;">Verified Community</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted);">Join a network of over 10,000 trusted earners.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div style="background: var(--glass); padding: 0.5rem; border-radius: 10px; color: var(--secondary);"><i data-lucide="zap"></i></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.2rem;">Quick Setup</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted);">Get active in less than 24 hours after registration.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div style="background: var(--glass); padding: 0.5rem; border-radius: 10px; color: var(--success);"><i data-lucide="headphones"></i></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.2rem;">24/7 Mentorship</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted);">We never leave you alone. Support is just a click away.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="margin-bottom: 2rem;" class="text-center">Create Your Account</h3>
+                    <form onsubmit="event.preventDefault(); alert('Registration successful! Redirecting to dashboard...'); window.location.href='index.html';">
+                        <div class="form-group">
+                            <label><i data-lucide="user" style="width: 14px;"></i> Full Name</label>
+                            <input type="text" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i data-lucide="mail" style="width: 14px;"></i> Email Address</label>
+                            <input type="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i data-lucide="phone" style="width: 14px;"></i> Phone Number</label>
+                            <input type="tel" placeholder="Enter your mobile number" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i data-lucide="lock" style="width: 14px;"></i> Password</label>
+                            <input type="password" placeholder="Create a strong password" required>
+                        </div>
+                        <div style="margin-bottom: 2rem; font-size: 0.85rem; color: var(--text-muted);">
+                            <label style="display: flex; gap: 0.5rem; align-items: center; cursor: pointer;">
+                                <input type="checkbox" required style="width: auto;"> I agree to the <a href="#" style="color: var(--primary);">Terms and Conditions</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Complete Registration</button>
+                    </form>
+                    <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-muted);">Already have an account? <a href="#" style="color: var(--primary);">Login here</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/918276091033" class="whatsapp-float" target="_blank">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <!-- Footer same as index -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="index.html" class="logo footer-logo">
+                        <i data-lucide="zap"></i> DIGITAL <span>ERA</span>
+                    </a>
+                    <p style="color: var(--text-muted); margin-bottom: 2rem;">Digital Era is a leading digital opportunity platform dedicated to helping individuals achieve financial independence.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 1.5rem;">
+                        <a href="https://youtube.com/@rawsidetraders?si=1--viu9Lg8ERiPF3" target="_blank" style="color: #ff0000;"><i data-lucide="youtube"></i></a>
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <ul style="color: var(--text-muted);">
+                        <li><i data-lucide="mail"></i> thedigitalera700@gmail.com</li>
+                        <li><a href="https://wa.me/918276091033" target="_blank" style="color: inherit;"><i data-lucide="phone"></i> +91 8276091033 (Chat Now)</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Digital Era. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
